@@ -1,0 +1,7 @@
+logic_style,gate,power_uW,delay_ns,pdp_fJ
+CMOS,Feynman,12.8,9.97,127.616
+CMOS,Fredkin,11.4,0.29,3.306
+CMOS,Toffoli,1.9,5.06,9.614
+PFAL,Feynman,0.801,1.501,1.202
+PFAL,Fredkin,0.634,0.038,0.024
+PFAL,Toffoli,0.128,1.156,0.148
