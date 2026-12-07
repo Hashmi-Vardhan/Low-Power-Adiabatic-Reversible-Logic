@@ -1,10 +1,10 @@
 # Low Power Adiabatic Reversible Logic for VLSI Circuits
 
-Transistor-level design and comparative performance analysis of reversible logic gates, sequential storage and a Reversible Linear Feedback Shift Register (RLFSR) using conventional CMOS and Positive Feedback Adiabatic Logic (PFAL) in 180 nm technology.
+Transistor-level design and comparative performance analysis of reversible logic gates, sequential storage and a Reversible Linear Feedback Shift Register (RLFSR) using conventional CMOS and Positive Feedback Adiabatic Logic (PFAL) in 180nm technology.
 
 Undergraduate project work at NIT Andhra Pradesh, completed in 2024.
 
-`Cadence Virtuoso` `180 nm` `CMOS` `PFAL` `Reversible Logic` `RLFSR`
+`Cadence Virtuoso` `180nm` `CMOS` `PFAL` `Reversible Logic` `RLFSR`
 
 ---
 
@@ -26,7 +26,7 @@ Undergraduate project work at NIT Andhra Pradesh, completed in 2024.
 
 ## Project overview
 
-This study combines the information-preserving logical mappings of reversible gates with the energy-recovery approach of adiabatic logic. The objective is to evaluate power consumption, propagation delay and power-delay product (PDP) of individual reversible gates, and extend the circuit implementations to sequential logic and an RLFSR key-generation circuit.
+This study combines the information-preserving logical mappings of reversible gates with the energy-recovery approach of adiabatic logic. The objective is to evaluate power consumption, propagation delay and power-delay product (PDP) of individual reversible gates and extend the circuit implementations to sequential logic and an RLFSR key-generation circuit.
 
 Five circuit types were implemented in both conventional CMOS and PFAL: Feynman, Fredkin, Toffoli, reversible D flip-flop and RLFSR.
 
@@ -43,16 +43,16 @@ PFAL combines positive feedback with a time-varying power clock to support gradu
 ## Design methodology
 
 | Parameter | Configuration |
-| :--- | :--- |
+|:--- |:--- |
 | EDA environment | Cadence Virtuoso |
-| Technology | 180 nm |
+| Technology | 180nm |
 | Technology library | GPDK180 |
 | Simulation environment | ADE L |
 | Analysis | Transient |
 | Logic styles | Conventional CMOS and PFAL |
 | Quantitative metrics | Power, propagation delay and PDP |
 
-The design workflow included transistor-level schematic entry, check-and-save, transient testbench configuration, output waveform analysis, power and delay measurements using the Cadence calculator, and symbol creation for hierarchical circuit integration.
+The design workflow included transistor-level schematic entry, check-and-save, transient testbench configuration, output waveform analysis, power and delay measurements using the Cadence calculator and symbol creation for hierarchical circuit integration.
 
 The schematics and waveforms below document the original circuit implementations. Expand each implementation to view its evidence.
 
@@ -63,7 +63,7 @@ The schematics and waveforms below document the original circuit implementations
 The Feynman gate (controlled XOR) maps (A, B) to (A, A XOR B). The unchanged control output and XOR output allow the input pair to be reconstructed.
 
 <details>
-<summary><b>Conventional CMOS implementation</b> — schematic and transient waveform</summary>
+<summary><b>Conventional CMOS implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -76,7 +76,7 @@ The Feynman gate (controlled XOR) maps (A, B) to (A, A XOR B). The unchanged con
 </details>
 
 <details>
-<summary><b>PFAL implementation</b> — schematic and transient waveform</summary>
+<summary><b>PFAL implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -95,7 +95,7 @@ The Feynman gate (controlled XOR) maps (A, B) to (A, A XOR B). The unchanged con
 The Fredkin gate is a three-input, three-output controlled swap. When the control is 0, the other two inputs pass through unchanged; when it is 1, they are exchanged.
 
 <details>
-<summary><b>Conventional CMOS implementation</b> — schematic and transient waveform</summary>
+<summary><b>Conventional CMOS implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -108,7 +108,7 @@ The Fredkin gate is a three-input, three-output controlled swap. When the contro
 </details>
 
 <details>
-<summary><b>PFAL implementation</b> — schematic and transient waveform</summary>
+<summary><b>PFAL implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -127,7 +127,7 @@ The Fredkin gate is a three-input, three-output controlled swap. When the contro
 The Toffoli gate (controlled-controlled NOT) preserves both control inputs and inverts the target only when both controls are 1. The logical mapping is (A, B, C) to (A, B, C XOR (A AND B)).
 
 <details>
-<summary><b>Conventional CMOS implementation</b> — schematic and transient waveform</summary>
+<summary><b>Conventional CMOS implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -140,7 +140,7 @@ The Toffoli gate (controlled-controlled NOT) preserves both control inputs and i
 </details>
 
 <details>
-<summary><b>PFAL implementation</b> — schematic and transient waveform</summary>
+<summary><b>PFAL implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -161,7 +161,7 @@ The sequential circuit study extends the reversible gate designs to one-bit data
 ![Reversible D flip-flop architecture](architecture/reversible_d_flip_flop.png)
 
 <details>
-<summary><b>Conventional CMOS implementation</b> — schematic and transient waveform</summary>
+<summary><b>Conventional CMOS implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -174,7 +174,7 @@ The sequential circuit study extends the reversible gate designs to one-bit data
 </details>
 
 <details>
-<summary><b>PFAL implementation</b> — schematic and transient waveform</summary>
+<summary><b>PFAL implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -195,7 +195,7 @@ The RLFSR combines sequential storage and feedback logic to investigate reversib
 ![RLFSR block diagram](architecture/rlfsr_block_diagram.png)
 
 <details>
-<summary><b>Conventional CMOS implementation</b> — schematic and transient waveform</summary>
+<summary><b>Conventional CMOS implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -208,7 +208,7 @@ The RLFSR combines sequential storage and feedback logic to investigate reversib
 </details>
 
 <details>
-<summary><b>PFAL implementation</b> — schematic and transient waveform</summary>
+<summary><b>PFAL implementation</b>: schematic and transient waveform</summary>
 
 **Schematic**
 
@@ -224,10 +224,9 @@ The RLFSR combines sequential storage and feedback logic to investigate reversib
 
 ## Comparative performance analysis
 
-Original reported numerical results from Table 4.2 of the project thesis (page 36).
 
 | Logic style | Gate | Power (µW) | Delay (ns) | PDP (fJ) |
-| :--- | :--- | ---: | ---: | ---: |
+|:--- |:--- | ---: | ---: | ---: |
 | CMOS | Feynman | 12.80 | 9.97 | 127.616 |
 | CMOS | Fredkin | 11.40 | 0.290 | 3.306 |
 | CMOS | Toffoli | 1.90 | 5.06 | 9.614 |
@@ -258,14 +257,14 @@ PDP is the product of power and delay; the reported PDP values are retained at t
 Percentage reductions calculated relative to the corresponding CMOS reference, using the reported values above.
 
 | Gate | Power reduction | Delay reduction | PDP reduction |
-| :--- | ---: | ---: | ---: |
+|:--- | ---: | ---: | ---: |
 | Feynman | 93.74% | 84.94% | 99.06% |
 | Fredkin | 94.44% | 86.90% | 99.27% |
 | Toffoli | 93.26% | 77.15% | 98.46% |
 
 - PFAL reduced all three reported metrics for each evaluated reversible gate under the original simulation conditions.
 - Fredkin exhibited the largest relative reductions: 94.44% in power, 86.90% in delay and 99.27% in PDP.
-- The D flip-flop and RLFSR implementations extend the study to sequential circuits; separate numerical power-delay results for these complete circuits are not reported in Table 4.2.
+- The D flip-flop and RLFSR implementations extend the study to sequential circuits.
 
 ---
 
